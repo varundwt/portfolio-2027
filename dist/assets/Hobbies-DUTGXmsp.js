@@ -1,0 +1,51 @@
+import{j as e,m as i}from"./motion-56CrIkjs.js";import{g as s,f as I,R as p,E as H,S as D,e as x}from"./index-D5IrzQqk.js";import"./vendor-BYaLuz0C.js";import"./gsap-Cv7Rbbxj.js";/**
+ * @license lucide-react v1.79.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const g={name:"bike",size:24,node:[["circle",{cx:"18.5",cy:"17.5",r:"3.5",key:"15x4ox"}],["circle",{cx:"5.5",cy:"17.5",r:"3.5",key:"1noe27"}],["circle",{cx:"15",cy:"5",r:"1",key:"19l28e"}],["path",{d:"M12 17.5V14l-3-3 4-3 2 3h2",key:"1npguv"}]]};g.node;const P=s(g);/**
+ * @license lucide-react v1.79.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const u={name:"book-open",size:24,node:[["path",{d:"M12 5v16",key:"1f6ucr"}],["path",{d:"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z",key:"1fyvmf"}]]};u.node;const L=s(u);/**
+ * @license lucide-react v1.79.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const y={name:"cooking-pot",size:24,node:[["path",{d:"M2 12h20",key:"9i4pu4"}],["path",{d:"M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8",key:"u0tga0"}],["path",{d:"m4 8 16-4",key:"16g0ng"}],["path",{d:"m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8",key:"12cejc"}]]};y.node;const S=s(y);/**
+ * @license lucide-react v1.79.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const v={name:"dumbbell",size:24,node:[["path",{d:"M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z",key:"9m4mmf"}],["path",{d:"m2.5 21.5 1.4-1.4",key:"17g3f0"}],["path",{d:"m20.1 3.9 1.4-1.4",key:"1qn309"}],["path",{d:"M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z",key:"1t2c92"}],["path",{d:"m9.6 14.4 4.8-4.8",key:"6umqxw"}]]};v.node;const $=s(v);/**
+ * @license lucide-react v1.79.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const b={name:"feather",size:24,node:[["path",{d:"M14.086 18.412A2 2 0 0112.67 19H5v-7.672a2 2 0 01.586-1.414L11.75 3.75a6 6 0 118.49 8.49z",key:"1nq9jb"}],["path",{d:"M16 8 2 22",key:"vp34q"}],["path",{d:"M17.488 15H9",key:"16yirz"}]]};b.node;const T=s(b);/**
+ * @license lucide-react v1.79.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const k={name:"mic",size:24,node:[["path",{d:"M12 19v3",key:"npa21l"}],["path",{d:"M19 10v2a7 7 0 0 1-14 0v-2",key:"1vc78b"}],["rect",{x:"9",y:"2",width:"6",height:"13",rx:"3",key:"s6n7sd"}]]};k.node;const q=s(k);/**
+ * @license lucide-react v1.79.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const f={name:"notebook-pen",size:24,node:[["path",{d:"M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4",key:"re6nr2"}],["path",{d:"M2 6h4",key:"aawbzj"}],["path",{d:"M2 10h4",key:"l0bgd4"}],["path",{d:"M2 14h4",key:"1gsvsf"}],["path",{d:"M2 18h4",key:"1bu2t1"}],["path",{d:"M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z",key:"pqwjuv"}]]};f.node;const C=s(f);/**
+ * @license lucide-react v1.79.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const j={name:"pen-line",size:24,node:[["path",{d:"M13 21h8",key:"1jsn5i"}],["path",{d:"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z",key:"1a8usu"}]],aliases:["edit-3"]};j.node;const R=s(j);/**
+ * @license lucide-react v1.79.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const w={name:"pencil",size:24,node:[["path",{d:"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z",key:"1a8usu"}],["path",{d:"m15 5 4 4",key:"1mk7zo"}]]};w.node;const W=s(w);/**
+ * @license lucide-react v1.79.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const N={name:"tree-pine",size:24,node:[["path",{d:"m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17Z",key:"cpyugq"}],["path",{d:"M12 22v-3",key:"kmzjlo"}]]};N.node;const A=s(N),h=["Writing","Journaling","Singing","Drawing","Cooking","Gym","Reading","Poetry","Nature","Bike riding"],z={circle:"circle(50% at 50% 50%)",hex:"polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%)",octagon:"polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%)"},r=["bg-accent text-ink","bg-pine text-paper","bg-mustard text-ink","bg-lake text-paper","bg-foreground text-background"],_=["circle","hex","octagon","circle","hex","octagon","hex","circle","octagon","hex"],B=[-5,3,-3,5,-4,4,-2,5,-5,3],m=t=>({rest:{rotate:0,x:0,y:0,scale:1},hover:{rotate:[0,-t,t,-t/2,0],transition:{duration:.7}}}),M={Writing:{Icon:R,v:{rest:{x:0,y:0},hover:{x:[0,5,-2,6,0],y:[0,-1,1,-1,0],transition:{duration:.8}}}},Journaling:{Icon:C,v:m(10)},Singing:{Icon:q,v:{rest:{scale:1},hover:{scale:[1,1.22,1,1.22,1],transition:{duration:.9}}}},Drawing:{Icon:W,v:m(16)},Cooking:{Icon:S,v:{rest:{y:0},hover:{y:[0,-7,0,-5,0],transition:{duration:.8}}}},Gym:{Icon:$,v:{rest:{y:0,rotate:0},hover:{y:[0,-9,0,-9,0],rotate:[0,-6,0,6,0],transition:{duration:1}}}},Reading:{Icon:L,v:{rest:{scaleX:1},hover:{scaleX:[1,.78,1.06,1],transition:{duration:.7}}}},Poetry:{Icon:T,v:m(22)},Nature:{Icon:A,v:{rest:{rotate:0,originY:1},hover:{rotate:[0,-7,7,-4,0],transition:{duration:1.1}}}},"Bike riding":{Icon:P,v:{rest:{x:0},hover:{x:[0,10,-10,0],transition:{duration:.9,ease:"easeInOut"}}}}};function E({name:t,i:a,reduced:n}){const{Icon:c,v:l}=M[t],o=z[_[a]],d=B[a];return e.jsxs(i.li,{initial:n?!1:{opacity:0,scale:.55,rotate:d*4},whileInView:{opacity:1,scale:1,rotate:d},viewport:{once:!0,amount:.4},transition:{type:"spring",stiffness:260,damping:16,delay:a%5*.07},className:"flex flex-col items-center",children:[e.jsxs(i.button,{type:"button","aria-label":`${t}, badge ${String(a+1).padStart(2,"0")}`,initial:"rest",animate:"rest",whileHover:n?void 0:"hover",whileFocus:n?void 0:"hover",whileTap:{scale:.94},variants:{rest:{y:0,rotate:0},hover:{y:-8,rotate:-d/2}},transition:{type:"spring",stiffness:300,damping:14},"data-cursor":"wink",className:"patch group relative block size-[clamp(68px,8vw,104px)] rounded-full outline-offset-8",children:[e.jsx("span",{"aria-hidden":!0,className:"absolute inset-0 bg-foreground",style:{clipPath:o}}),e.jsxs("span",{"aria-hidden":!0,className:x("absolute inset-[2.5px] grid place-items-center",r[a%r.length]),style:{clipPath:o},children:[e.jsx("span",{className:"absolute inset-[13%] rounded-full border-[1.5px] border-dashed border-current opacity-55"}),e.jsx(i.span,{variants:l,className:"relative grid place-items-center",children:e.jsx(c,{"aria-hidden":!0,strokeWidth:1.6,className:"size-[clamp(1.5rem,2.6vw,2.2rem)]"})})]})]}),e.jsx("p",{className:"mt-2.5 text-center font-display text-[clamp(0.95rem,1.3vw,1.15rem)] leading-tight text-foreground",children:t})]})}function O({name:t,i:a,reduced:n}){const{Icon:c,v:l}=M[t],o=z[_[a]];return e.jsx(i.li,{initial:n?!1:{opacity:0,y:12,scale:.9},whileInView:{opacity:1,y:0,scale:1},viewport:{once:!0,amount:.5},transition:{type:"spring",stiffness:300,damping:20,delay:a%4*.05},children:e.jsxs(i.button,{type:"button",initial:"rest",animate:"rest",whileTap:n?void 0:"hover",className:"inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-foreground bg-elevated py-[3px] pl-[3px] pr-3 shadow-[2px_2px_0_hsl(var(--ink))] outline-offset-4 transition-[translate,box-shadow] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none",children:[e.jsxs("span",{"aria-hidden":!0,className:"relative grid size-7 place-items-center",children:[e.jsx("span",{className:"absolute inset-0 bg-foreground",style:{clipPath:o}}),e.jsx("span",{className:x("absolute inset-[1.5px] grid place-items-center",r[a%r.length]),style:{clipPath:o},children:e.jsx(i.span,{variants:l,className:"grid place-items-center",children:e.jsx(c,{"aria-hidden":!0,strokeWidth:1.8,className:"size-3.5"})})})]}),e.jsx("span",{className:"font-display text-[14px] leading-none text-foreground",children:t})]})})}function X(){const t=I();return e.jsx("section",{id:"hobbies","aria-labelledby":"hobbies-title",className:"section-pad relative",children:e.jsxs("div",{className:"wrap",children:[e.jsx(p,{children:e.jsx(H,{children:"08 / Hobbies"})}),e.jsxs(D,{id:"hobbies-title",className:"mt-6 max-w-[22ch] text-title text-foreground",children:["What I do for ",e.jsx("em",{className:"heading-accent",children:"fun"})]}),e.jsx(p,{as:"p",className:"mt-6 max-w-[48ch] text-[clamp(1.05rem,1.5vw,1.25rem)] text-secondary",children:"When the laptop is closed, this is what I like to do."}),e.jsx(p,{className:"mt-10",children:e.jsxs("div",{className:"card-surface relative px-3.5 pb-5 pt-11 [background-image:radial-gradient(hsl(var(--foreground)/0.13)_1px,transparent_1.4px)] [background-size:18px_18px] md:px-10 md:pb-9 md:pt-14",children:[e.jsx("span",{"aria-hidden":!0,className:"tape absolute -top-3 left-1/2 h-6 w-28 -translate-x-1/2 -rotate-2"}),e.jsxs("p",{className:"label absolute left-5 top-4 md:left-8",children:["The sash · ",h.length," badges"]}),e.jsx("ul",{className:"flex flex-wrap justify-center gap-2 md:hidden",children:h.map((a,n)=>e.jsx(O,{name:a,i:n,reduced:t},a))}),e.jsx("ul",{className:"hidden gap-x-4 gap-y-8 md:grid md:grid-cols-5",children:h.map((a,n)=>e.jsx(E,{name:a,i:n,reduced:t},a))})]})})]})})}export{X as Hobbies};
