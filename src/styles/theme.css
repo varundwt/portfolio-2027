@@ -1,0 +1,123 @@
+/* Theme tokens. HSL triples (shadcn style) so Tailwind can apply alpha.
+   Light = misty paper + navy ink. Dark = deep water at night.
+   Every colour on the site resolves to one of these variables.
+   The whole palette is a family of blues so nothing competes for attention. */
+:root {
+  --radius: 0.625rem;
+
+  --background: 210 38% 93%;         /* mist #e6edf4 */
+  --elevated: 210 45% 97.5%;         /* card paper #f6f9fc */
+  --surface: 212 32% 88%;            /* sunk paper #d9e3ee */
+
+  --foreground: 220 45% 11%;         /* navy ink #0f172a */
+  --secondary: 220 30% 22%;
+  --secondary-foreground: 220 30% 22%;
+  --muted-foreground: 218 18% 36%;
+  --faint: 218 12% 50%;
+  --highlight: 220 45% 11%;
+
+  --accent-text: 221 78% 38%;        /* deep blue: >6:1 on mist */
+  --accent: 212 92% 60%;             /* clear blue #3b8cf5 */
+  --accent-foreground: 220 45% 8%;   /* navy on blue */
+  --status: 150 55% 28%;
+  --destructive: 0 72% 45%;
+  --ring: 221 78% 38%;
+
+  /* Extra inks used by signs, stamps and tape */
+  --pine: 198 55% 25%;               /* deep teal-blue */
+  --lake: 222 55% 36%;               /* lake blue */
+  --mustard: 200 78% 82%;            /* ice blue (tape, sticky notes) */
+  --paper-on-ink: 210 45% 97.5%;
+  /* Fixed in both themes: for text on bright signs and stickers */
+  --ink: 220 45% 11%;
+  --paper: 210 45% 97.5%;
+
+  --border: 220 45% 11% / 0.18;
+  --border-strong: 220 45% 11% / 0.55;
+
+  --selection-bg: 212 92% 60% / 0.3;
+  --selection-fg: 220 45% 11%;
+
+  --grain-opacity: 0.35;
+  --grain-blend: multiply;
+  --orb-opacity: 0;
+  --grid-line: 220 45% 11% / 0.05;
+
+  --hard: 4px 4px 0 hsl(var(--foreground));
+  --hard-hover: 7px 7px 0 hsl(var(--foreground));
+  --hard-sm: 2px 2px 0 hsl(var(--foreground));
+  --card-shadow: var(--hard);
+  --card-shadow-hover: var(--hard-hover);
+  --card-glow: 0 0 0 0 transparent;
+  --card-highlight: 0 0 0 0 transparent;
+
+  /* Pond ripples (rgb triples read by the canvas): crest light, trough shade */
+  --pond-hi: 255 255 255;
+  --pond-lo: 70 118 184;
+
+  /* Activity ramp: shallow to deep water */
+  --heat-0: #d9e3ee;
+  --heat-1: #b4cdea;
+  --heat-2: #7fb0e6;
+  --heat-3: #3d83d6;
+  --heat-4: #1b4fa0;
+
+  --cursor-ink: 220 45% 11%;
+  --moon: 48 96% 80%;
+  --sun-core: 38 96% 58%;
+  --sun-glow: 48 98% 62%;
+}
+
+.dark {
+  --background: 222 42% 7%;          /* deep water #0a0f19 */
+  --elevated: 222 36% 10.5%;         /* #11172a */
+  --surface: 222 30% 14%;            /* #19203a */
+
+  --foreground: 210 40% 92%;         /* foam #e5ecf5 */
+  --secondary: 212 30% 78%;
+  --secondary-foreground: 212 30% 78%;
+  --muted-foreground: 214 16% 62%;
+  --faint: 214 12% 45%;
+  --highlight: 210 40% 92%;
+
+  --accent-text: 206 95% 72%;
+  --accent: 208 92% 64%;             /* #55a6f7 */
+  --accent-foreground: 222 42% 7%;
+  --status: 142 69% 58%;
+  --destructive: 0 90% 70%;
+  --ring: 206 95% 72%;
+
+  --pine: 196 45% 26%;
+  --lake: 218 52% 36%;
+  --mustard: 200 70% 72%;
+  --paper-on-ink: 210 40% 92%;
+
+  --border: 210 40% 92% / 0.13;
+  --border-strong: 210 40% 92% / 0.5;
+
+  --selection-bg: 208 92% 64% / 0.35;
+  --selection-fg: 210 40% 96%;
+
+  --grain-opacity: 0.09;
+  --grain-blend: soft-light;
+  --orb-opacity: 0;
+  --grid-line: 210 40% 92% / 0.05;
+
+  --hard: 4px 4px 0 hsl(var(--accent));
+  --hard-hover: 7px 7px 0 hsl(var(--accent));
+  --hard-sm: 2px 2px 0 hsl(var(--accent));
+  --card-shadow: var(--hard);
+  --card-shadow-hover: var(--hard-hover);
+
+  --pond-hi: 150 200 255;
+  --pond-lo: 24 48 92;
+
+  --heat-0: rgba(210, 228, 255, 0.07);
+  --heat-1: rgba(85, 166, 247, 0.26);
+  --heat-2: rgba(85, 166, 247, 0.5);
+  --heat-3: rgba(85, 166, 247, 0.75);
+  --heat-4: #55a6f7;
+
+  --cursor-ink: 210 40% 92%;
+  --moon: 50 90% 82%;
+}
